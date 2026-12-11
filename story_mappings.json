@@ -922,5 +922,9 @@
   "fan-khoc-vi-nhac-cua-toi-con-toi-ban-ngot-ngao-voi-vo-thien-hau": {
     "title": "FAN KHÓC VÌ NHẠC CỦA TÔI, CÒN TÔI BẬN NGỌT NGÀO VỚI VỢ THIÊN HẬU",
     "folder_slug": "fan-khoc-vi-nhac-cua-toi-con-toi-ban-ngot-ngao-voi-vo-thien-hau"
+  },
+  "lai-xe-ho-thoi-ma-sao-khach-hang-toan-nguoi-ky-quac": {
+    "title": "LÁI XE HỘ THÔI MÀ, SAO KHÁCH HÀNG TOÀN NGƯỜI KỲ QUẶC?",
+    "folder_slug": "lai-xe-ho-thoi-ma-sao-khach-hang-toan-nguoi-ky-quac"
   }
 }
