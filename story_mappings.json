@@ -926,5 +926,9 @@
   "lai-xe-ho-thoi-ma-sao-khach-hang-toan-nguoi-ky-quac": {
     "title": "LÁI XE HỘ THÔI MÀ, SAO KHÁCH HÀNG TOÀN NGƯỜI KỲ QUẶC?",
     "folder_slug": "lai-xe-ho-thoi-ma-sao-khach-hang-toan-nguoi-ky-quac"
+  },
+  "toi-chi-dang-video-thoi-sao-ca-chu-thien-doi-xu-toi": {
+    "title": "TÔI CHỈ ĐĂNG VIDEO THÔI, SAO CẢ CHƯ THIÊN ĐÒI XỬ TÔI?",
+    "folder_slug": "toi-chi-dang-video-thoi-sao-ca-chu-thien-doi-xu-toi"
   }
 }
