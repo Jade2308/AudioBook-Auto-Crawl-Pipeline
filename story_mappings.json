@@ -946,5 +946,9 @@
   "kich-ban-bi-toan-mang-che-gieu-qua-tay-toi-lai-thanh-phim-dai-bao": {
     "title": "KỊCH BẢN BỊ TOÀN MẠNG CHẾ GIỄU, QUA TAY TÔI LẠI THÀNH PHIM ĐẠI BẠO",
     "folder_slug": "kich-ban-bi-toan-mang-che-gieu-qua-tay-toi-lai-thanh-phim-dai-bao"
+  },
+  "toi-chi-ngu-mot-giac-sao-ca-doan-phim-lai-bao-canh-sat": {
+    "title": "TÔI CHỈ NGỦ MỘT GIẤC, SAO CẢ ĐOÀN PHIM LẠI BÁO CẢNH SÁT?",
+    "folder_slug": "toi-chi-ngu-mot-giac-sao-ca-doan-phim-lai-bao-canh-sat"
   }
 }
