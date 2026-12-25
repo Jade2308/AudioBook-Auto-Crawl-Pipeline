@@ -252,8 +252,8 @@
     "folder_slug": "bi-he-thong-ep-di-nhap-ngu-toi-lai-tro-thanh-than-chien-tranh-manh-nhat"
   },
   "thap-nien-70-nguoi-dan-ong-lanh-lung-nhat-quan-khu-cuoi-cung-cung-quy-xuong-vi-vo": {
-    "title": "Thập Niên 70: Người Đàn Ông Lạnh Lùng Nhất Quân Khu Cuối Cùng Cũng Quỳ Xuống Vì Vợ!",
-    "folder_slug": "thap-nien-70-nguoi-dan-ong-lanh-lung-nhat-quan-khu-cuoi-cung-cung-quy-xuong-vi-vo"
+    "title": "Thập Niêm 70 Người Đàn Ông Lạnh Lùng Nhất Quân Khu Cuối Cùng Cũng Qùy Xuống Vì Vợ",
+    "folder_slug": "thap-niem-70-nguoi-dan-ong-lanh-lung-nhat-quan-khu-cuoi-cung-cung-quy-xuong-vi-vo"
   },
   "livestream-hoang-dao-toi-xay-thien-duong-giua-bien-khoi": {
     "title": "LIVESTREAM HOANG ĐẢO: TÔI XÂY THIÊN ĐƯỜNG GIỮA BIỂN KHƠI",
@@ -990,5 +990,17 @@
   "vo-bi-tu-ban-chen-ep-toi-danh-phai-ra-tay-khuay-dao-gioi-giai-tri": {
     "title": "VỢ BỊ TƯ BẢN CHÈN ÉP, TÔI ĐÀNH PHẢI RA TAY KHUẤY ĐẢO GIỚI GIẢI TRÍ!",
     "folder_slug": "vo-bi-tu-ban-chen-ep-toi-danh-phai-ra-tay-khuay-dao-gioi-giai-tri"
+  },
+  "tao-anh-poster-truyen-169-thuc-tinh-he-thong-than-hao-toi-bat-dau-cuoc-song-an-choi-dinh-cap": {
+    "title": "Thức Tỉnh Hệ Thống Thần Hào, Tôi Bắt Đầu Cuộc Sống Ăn Chơi Đỉnh Cấp!",
+    "folder_slug": "thuc-tinh-he-thong-than-hao-toi-bat-dau-cuoc-song-an-choi-dinh-cap"
+  },
+  "am-nhac-dien-anh-van-hoc-toi-deu-la-bac-thay-trong-the-gioi-nay": {
+    "title": "Âm Nhạc, Điện Ảnh, Văn Học, Tôi Đều Là Bậc Thầy Trong Thế Giới Này!",
+    "folder_slug": "am-nhac-dien-anh-van-hoc-toi-deu-la-bac-thay-trong-the-gioi-nay"
+  },
+  "bi-thanh-mai-da-khoi-nhom-nhac-toi-tro-thanh-ca-than-khien-ca-gioi-giai-tri-chan-dong": {
+    "title": "Bị Thanh Mai Đá Khỏi Nhóm Nhạc, Tôi Trở Thành Ca Thần Khiến Cả Giới Giải Trí Chấn Động!",
+    "folder_slug": "bi-thanh-mai-da-khoi-nhom-nhac-toi-tro-thanh-ca-than-khien-ca-gioi-giai-tri-chan-dong"
   }
 }
